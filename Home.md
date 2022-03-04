@@ -26,8 +26,8 @@ The .NET library provides a set of methods to deep-copy an instance of any objec
 The following Nuget libraries were evaluated for functionality and performance:
 |Library|Comments|
 |-----|-----|
-|ShereSoft.DeepCloning 1.0.0|Fastest and most feature-rich of all|
-|ObjectCloner 2.2.2|Shallow clones when declaring type of System.Object. Thus, anonymous objects cannot be cloned properly.|
+|ShereSoft.DeepCloning 1.0.2|Fastest and most feature-rich of all|
+|ObjectCloner 2.2.2|Error on copying multi-dimensional arrays of non-primitive types. Shallow clones when declaring type of System.Object. Thus, anonymous objects cannot be cloned properly.|
 |Skelp.MirrorClone 1.1.0|Deep-Copying fails when property is defined as a base type.|
 |AnyClone 1.1.2|Does not maintain shared references. (Deep-copies every instance.)|
 |DeepCopy.Expression 1.3.0|Cannot handle circular references. Shallow clones when declaring type of System.Object.|
@@ -36,11 +36,11 @@ The following Nuget libraries were evaluated for functionality and performance:
 Performance is measured by cloning the following object 10 times in a loop after a warmup.
 |Library|Performance(0-100: 0 as fastest and 100 as slowest)|
 |-----|-----|
-|ShereSoft.DeepCloning 1.0.0|0|
-|ObjectCloner 2.2.2|5|
+|ShereSoft.DeepCloning 1.0.2|0|
+|ObjectCloner 2.2.2|50|
 |Skelp.MirrorClone 1.1.0|100|
 
-> ObjectCloner 2.2.2 comes very close to ShereSoft.DeepCloning for performance.
+> ObjectCloner 2.2.2 comes close to ShereSoft.DeepCloning for performance and type coverage.
 
 ## Framework Support
 ***
